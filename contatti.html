@@ -42,7 +42,11 @@ gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personali
         <div><dt class="label">Email</dt><dd><a href="mailto:info@hangover.studio">info@hangover.studio</a></dd></div>
         <div><dt class="label">Sede</dt><dd>Napoli</dd></div>
       </dl>
-      <form id="contact-form" data-endpoint="https://formspree.io/f/XXXX" novalidate>
+      <form id="contact-form" data-endpoint="https://formsubmit.co/ajax/info@hangover.studio" novalidate>
+        <input type="hidden" name="_subject" value="Nuova richiesta dal sito hangover.studio">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
         <div class="field"><label class="label" for="f-nome">Nome e cognome</label><input id="f-nome" name="nome" autocomplete="name" required></div>
         <div class="field"><label class="label" for="f-azienda">Azienda</label><input id="f-azienda" name="azienda" autocomplete="organization"></div>
         <div class="field"><label class="label" for="f-sito">Sito web</label><input id="f-sito" name="sito" type="url" inputmode="url" placeholder="https://"></div>
